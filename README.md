@@ -1,6 +1,6 @@
 # Shanmugam Rajendran
 
-**Quality Engineering Senior Analyst | AI-assisted Robot Framework Testing | Tricentis Tosca | SAP Fiori**
+**Quality Engineering Senior Analyst | Manual Testing | AI-Assisted Robot Framework | Tricentis Tosca | SAP Fiori**
 
 I am a quality engineering professional based in Chennai, India, with 7+ years of experience in software testing and quality assurance across healthcare and banking. I currently work at Accenture, supporting AI-assisted Robot Framework test automation. My earlier hands-on automation experience includes Tricentis Tosca and end-to-end SAP Fiori testing.
 
