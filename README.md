@@ -20,7 +20,7 @@ I am a quality engineering professional based in Chennai, India, with 7+ years o
 - **Accenture** — Quality Engineering Senior Analyst, Nov 2025–Present
   - Current project — Merck (AI-assisted Robot Framework and manual testing)
   - Previous project — Johnson & Johnson (Healthcare, SAP Fiori and Tricentis Tosca)
-- **Tata Consultancy Services** — Quality Assurance / Test Engineer, Feb 2022–Nov 2025
+- **Tata Consultancy Services** — Systems Engineer, Feb 2022–Nov 2025
   - Project — CIBC Banking
 - **Cognizant Technology Solutions** — Test Engineer, Oct 2019–Jan 2022
   - Project — PG&E
@@ -34,6 +34,11 @@ I am a quality engineering professional based in Chennai, India, with 7+ years o
 - Create a Git branch, commit and push changes, and follow the team process for merging.
 - Validate changes in SIT and support UAT. Raise defects in Jira, retest fixes, record comments and close resolved defects.
 
+## Awards and recognition
+
+- TCS Service & Commitments Award, February 2025
+- TCS Best Team Award, April 2023
+
 ## Certifications
 
 - Tricentis Tosca Automation Specialist Level 1 (AS1)
@@ -43,6 +48,7 @@ I am a quality engineering professional based in Chennai, India, with 7+ years o
 ## Portfolio
 
 - [Tosca Automation Portfolio](https://github.com/shanmugam-tosca/tosca-automation-portfolio) — sample test scenarios, test cases, test data and Tosca testing approaches
+- [QA Practice Projects](https://github.com/shanmugam-tosca/qa-practice-projects) — fictional manual test cases and a Robot Framework order validation suite
 - [Portfolio website](https://shanmugam-tosca.github.io/)
 
 Examples use fictional data and exclude confidential employer and client materials.
