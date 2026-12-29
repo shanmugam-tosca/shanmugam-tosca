@@ -9,7 +9,7 @@ I am a quality engineering professional based in Chennai, India, with 7+ years o
 - **Current automation workflow:** Robot Framework test generation and execution with GitHub Copilot in Visual Studio Code
 - **Prior Tosca experience:** Tosca Commander, module scanning and creation, Test Cases, Test Step Blocks and Execution Lists
 - **SAP testing:** SAP Fiori, SAP applications and end-to-end business processes
-- **Testing:** Functional, manual, smoke, regression, integration, system, SIT, UAT, UI and end-to-end testing
+- **Testing:** Functional, manual, smoke, regression, integration (previous projects), system, SIT, UAT, UI and end-to-end testing
 - **Test management:** Requirement analysis, test planning, scenario and case design, execution, reporting and defect lifecycle management
 - **Test data:** Preparation, positive and negative data, validation and Test Data Management
 - **API testing:** Postman, REST API functional testing and request/response validation
@@ -18,8 +18,12 @@ I am a quality engineering professional based in Chennai, India, with 7+ years o
 ## Professional experience
 
 - **Accenture** — Quality Engineering Senior Analyst, Nov 2025–Present
+  - Current project — Merck (AI-assisted Robot Framework and manual testing)
+  - Previous project — Johnson & Johnson (Healthcare, SAP Fiori and Tricentis Tosca)
 - **Tata Consultancy Services** — Quality Assurance / Test Engineer, Feb 2022–Nov 2025
+  - Project — CIBC Banking
 - **Cognizant Technology Solutions** — Test Engineer, Oct 2019–Jan 2022
+  - Project — PG&E
 
 ## Current testing workflow
 
