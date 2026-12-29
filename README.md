@@ -23,6 +23,8 @@ I am a quality engineering professional based in Chennai, India, with 7+ years o
 
 ## Current testing workflow
 
+- Read Jira stories, explore application behaviour manually and validate expected and unexpected outcomes.
+- Record defects found during manual or automated testing with reproduction steps and evidence.
 - Use Visual Studio Code and GitHub Copilot to assist with creating Robot Framework test cases from Jira story references.
 - Run tests in headed mode, review results and troubleshoot execution with command assistance.
 - Create a Git branch, commit and push changes, and follow the team process for merging.
